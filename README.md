@@ -8,7 +8,7 @@
 ### 🚀 Sobre mim
 - 🎓 Cursando **Análise e Desenvolvimento de Sistemas (ADS)**
 - 💻 Desenvolvendo projetos práticos em **Python**, **IA Aplicada (RAG / LLMs)**, **Automação** e **Desenvolvimento Web**
-- 🌱 Foco atual em arquitetura de software, versionamento com Git/GitHub e aplicações orientadas a dados
+- 🎯 Foco atual em arquitetura de software, versionamento com Git/GitHub e aplicações orientadas a dados
 
 ---
 
@@ -26,7 +26,7 @@
 
 ### 📌 Projetos em Destaque
 - 🛡️ **[Assistente Jurídico Inteligente — LGPD](https://github.com/GhiVasconcellos/assistente-rag-lgpd)**: Aplicação de Recuperação e Geração Aumentada (RAG) com Python, ChromaDB, Gemini e Streamlit para consultas fundamentadas na LGPD e normas da ANPD.
-- 🤖 **NotaVault**: Bot no Telegram desenvolvido para organização automatizada de notas fiscais e comprovantes.
+- 🤖 **[NotaVault](https://github.com/GhiVasconcellos/NotaVault): Bot no Telegram desenvolvido para organização automatizada de notas fiscais e comprovantes.
 - 📄 **[Currículo Digital](https://github.com/GhiVasconcellos/Currículo-Guilherme)**: Página web estruturada em HTML/CSS para apresentação profissional.
 
 ---
